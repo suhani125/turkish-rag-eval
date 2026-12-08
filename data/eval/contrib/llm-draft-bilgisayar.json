@@ -478,42 +478,57 @@
   "question": "Gündelik yaşamda karşılaşılan kayıt saklama sistemlerine hangi örnekler veriliyor?",
   "doc_id": "25639",
   "doc_title": "Veritabanı",
-  "answer_span": "Telefonlardaki kişi rehberi günlük hayatta çok basit bir şekilde kullanılan veri tabanı örneği olarak kabul edilebilir. Bunların dışında internet sitelerindeki üyelik sistemleri, akademik dergilerin ve üniversitelerin tez yönetim sistemleri de veri tabanı kullanımına örnektir.",
+  "answer_span": "Telefonlardaki kişi rehberi günlük hayatta çok basit bir şekilde kullanılan veritabanı örneği olarak kabul edilebilir. Bunların dışında internet sitelerindeki üyelik sistemleri, akademik dergilerin ve üniversitelerin tez yönetim sistemleri de veritabanı kullanımına örnektir.",
   "annotator": "llm-1",
   "source": "llm-draft",
   "second_annotation": {
    "annotator": "llm-2",
    "answer_span": "Telefonlardaki kişi rehberi günlük hayatta çok basit bir şekilde kullanılan veri tabanı örneği olarak kabul edilebilir. Bunların dışında internet sitelerindeki üyelik sistemleri, akademik dergilerin ve üniversitelerin tez yönetim sistemleri de veri tabanı kullanımına örnektir."
   },
-  "review": "agreed"
+  "review": "agreed",
+  "human_review": {
+   "reviewer": "suhani125",
+   "verdict": "fixed",
+   "note": "Article now spells veri"
+  }
  },
  {
   "qid": "llm-bilgisayar-033",
   "question": "Bu alanda ayrı bir uzmanlık rolünün ortaya çıkmasına ne yol açtı?",
   "doc_id": "25639",
   "doc_title": "Veritabanı",
-  "answer_span": "veri tabanı sistemlerinin kurulumu, konfigürasyonu, düzeni, sorgulaması, güvenliği ve denetiminin karmaşık bir hâl alması veri tabanı yöneticiliği kavramının oluşmasına neden olmuştur.",
+  "answer_span": "Veritabanı sistemlerinin kurulumu, konfigürasyonu, düzeni, sorgulaması, güvenliği ve denetiminin karmaşık bir hâl alması veritabanı yöneticiliği kavramının oluşmasına neden olmuştur.",
   "annotator": "llm-1",
   "source": "llm-draft",
   "second_annotation": {
    "annotator": "llm-2",
    "answer_span": "veri tabanı sistemlerinin kurulumu, konfigürasyonu, düzeni, sorgulaması, güvenliği ve denetiminin karmaşık bir hâl alması veri tabanı yöneticiliği kavramının oluşmasına neden olmuştur."
   },
-  "review": "agreed"
+  "review": "agreed",
+  "human_review": {
+   "reviewer": "suhani125",
+   "verdict": "fixed",
+   "note": "Article now spells veri"
+  }
  },
  {
   "qid": "llm-bilgisayar-034",
   "question": "NoSQL sistemleri hangi ilkeyle çalışır ve tablolu sistemlere göre üstünlükleri nedir?",
   "doc_id": "25639",
   "doc_title": "Veritabanı",
-  "answer_span": "İlişkisel olmayan (NoSQL) veri tabanı sistemleri anahtar-değer prensibiyle çalışan veri tabanı sistemleridir. Bunlar ilişkisel veritabanlarına göre daha hızlıdırlar.",
+  "answer_span": "İlişkisel olmayan (NoSQL) veritabanı sistemleri anahtar-değer prensibiyle çalışan veritabanı sistemleridir. Bunlar ilişkisel veritabanlarına göre daha hızlıdırlar.",
   "annotator": "llm-1",
   "source": "llm-draft",
   "second_annotation": {
    "annotator": "llm-2",
    "answer_span": "İlişkisel olmayan (NoSQL) veri tabanı sistemleri anahtar-değer prensibiyle çalışan veri tabanı sistemleridir. Bunlar ilişkisel veritabanlarına göre daha hızlıdırlar."
   },
-  "review": "agreed"
+  "review": "agreed",
+  "human_review": {
+   "reviewer": "suhani125",
+   "verdict": "fixed",
+   "note": "Article now spells veri"
+  }
  },
  {
   "qid": "llm-bilgisayar-035",
@@ -534,14 +549,19 @@
   "question": "Depolanacak kayıtların yapısını tarif eden tanıma ne ad verilir?",
   "doc_id": "25639",
   "doc_title": "Veritabanı",
-  "answer_span": "veri tabanında asıl önemli kavram, kayıt yığını ya da bilgi parçalarının tanımlanmasıdır. Bu tanıma şema adı verilir.",
+  "answer_span": "Veritabanında asıl önemli kavram, kayıt yığını ya da bilgi parçalarının tanımlanmasıdır. Bu tanıma şema adı verilir.",
   "annotator": "llm-1",
   "source": "llm-draft",
   "second_annotation": {
    "annotator": "llm-2",
    "answer_span": "Bu tanıma şema adı verilir."
   },
-  "review": "agreed"
+  "review": "agreed",
+  "human_review": {
+   "reviewer": "suhani125",
+   "verdict": "fixed",
+   "note": "Article now spells veri"
+  }
  },
  {
   "qid": "llm-bilgisayar-037",
